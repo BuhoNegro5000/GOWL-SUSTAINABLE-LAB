@@ -1,0 +1,6 @@
+{
+  "name": "GOWL Sustainability Lab",
+  "description": "Plataforma científica de cálculo, evaluación y gestión de la sostenibilidad de Green Owl Labs con motor matemático trazable, simulador de escenarios, gemelo digital y Copilot científico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
